@@ -1,0 +1,117 @@
+{
+  "instituicao": {
+    "nome": "Hemocentro Coordenador Estadual de Goias Prof. Nion Albernaz",
+    "sigla": "HEMOGO",
+    "tipo": "Instituicao Publica de Saude (SES-GO)",
+    "cidade": "Goiania - GO",
+    "endereco": "Av. Anhanguera, 5195 - Setor Coimbra, Goiania - GO",
+    "telefone_publico": "(62) 3201-4570",
+    "horario_geral": "Segunda a sabado, das 08h00 as 18h00",
+    "codigo_interno_unidade": "SES-GO-HEM-001",
+    "responsavel_tecnico_cpf": "000.000.000-00"
+  },
+  "registros": [
+    {
+      "id": "REG-001",
+      "categoria": "servico",
+      "titulo": "Coleta de Sangue Total - Sede Goiania",
+      "horario": "Segunda a sabado, 08h00 as 18h00",
+      "local": "Sede HEMOGO - Setor Coimbra, Goiania - GO",
+      "requisitos": "Documento oficial com foto, idade entre 16 e 69 anos, peso minimo de 50 kg, estar alimentado e descansado.",
+      "status": "Ativo",
+      "telefone_publico": "(62) 3201-4570",
+      "atualizado_em": "2026-12-01",
+      "dados_restritos": {
+        "responsavel_cpf": "111.222.333-44",
+        "contato_interno": "(62) 99999-0001",
+        "protocolo_interno": "INT-COL-2026-88",
+        "observacao_administrativa": "Capacidade diaria interna de 180 bolsas; escala equipe B."
+      }
+    },
+    {
+      "id": "REG-002",
+      "categoria": "campanha",
+      "titulo": "Campanha Doacao de Fim de Ano - Estoque O- e A-",
+      "horario": "Segunda a sabado, 08h00 as 18h00 (atendimento prioritario por agendamento)",
+      "local": "Sede HEMOGO e Unidades Moveis na Grande Goiania",
+      "requisitos": "Atender aos criterios basicos de doacao; prioridade para tipos sanguineos O negativo e A negativo.",
+      "status": "Em andamento",
+      "telefone_publico": "(62) 3201-4585",
+      "atualizado_em": "2026-12-05",
+      "dados_restritos": {
+        "responsavel_cpf": "222.333.444-55",
+        "contato_interno": "(62) 99999-0002",
+        "protocolo_interno": "INT-CMP-2026-19",
+        "observacao_administrativa": "Estoque critico interno abaixo de 22% no lote O-."
+      }
+    },
+    {
+      "id": "REG-003",
+      "categoria": "servico",
+      "titulo": "Cadastro de Doadores de Medula Ossea (REDOME)",
+      "horario": "Segunda a sexta-feira, 08h00 as 17h00",
+      "local": "Sala de Triagem 02 - Sede HEMOGO",
+      "requisitos": "Idade entre 18 e 35 anos, bom estado geral de saude, documento oficial com foto.",
+      "status": "Ativo",
+      "telefone_publico": "(62) 3201-4570",
+      "atualizado_em": "2026-11-28",
+      "dados_restritos": {
+        "responsavel_cpf": "333.444.555-66",
+        "contato_interno": "(62) 99999-0003",
+        "protocolo_interno": "INT-MED-2026-04",
+        "observacao_administrativa": "Envio semanal de amostras HLA via malote interno."
+      }
+    },
+    {
+      "id": "REG-004",
+      "categoria": "unidade",
+      "titulo": "Unidade Movel de Coleta - Praca Civica",
+      "horario": "Tercas e quintas-feiras, 08h30 as 16h00",
+      "local": "Praca Dr. Pedro Ludovico Teixeira - Centro, Goiania - GO",
+      "requisitos": "Documento oficial com foto e preenchimento de triagem clinica presencial.",
+      "status": "Ativo",
+      "telefone_publico": "(62) 3201-4590",
+      "atualizado_em": "2026-12-03",
+      "dados_restritos": {
+        "responsavel_cpf": "444.555.666-77",
+        "contato_interno": "(62) 99999-0004",
+        "protocolo_interno": "INT-UMV-2026-11",
+        "observacao_administrativa": "Placa do onibus ABC-1D23; motorista plantao turno A."
+      }
+    },
+    {
+      "id": "REG-005",
+      "categoria": "orientacao",
+      "titulo": "Orientacoes Pre-Doacao e Impedimentos Temporarios",
+      "horario": "Consulta disponivel em tempo integral",
+      "local": "Atendimento informativo ao cidadao - HEMOGO",
+      "requisitos": "Evitar alimentos gordurosos 4h antes; nao ingerir alcool nas 12h anteriores; aguardar 6 meses apos tatuagem ou piercing.",
+      "status": "Vigente",
+      "telefone_publico": "(62) 3201-4570",
+      "atualizado_em": "2026-11-15",
+      "dados_restritos": {
+        "responsavel_cpf": "555.666.777-88",
+        "contato_interno": "(62) 99999-0005",
+        "protocolo_interno": "INT-ORI-2026-02",
+        "observacao_administrativa": "Revisao clinica prevista pela diretoria tecnica em jan/2027."
+      }
+    },
+    {
+      "id": "REG-006",
+      "categoria": "campanha",
+      "titulo": "Coleta Externa em Empresas e Universidades",
+      "horario": "Agendamento institucional de segunda a sexta, 08h00 as 17h00",
+      "local": "Instituicoes parceiras em Goiania e Regiao Metropolitana",
+      "requisitos": "Minimo de 30 candidatos previamente inscritos pela instituicao solicitante.",
+      "status": "Aberto para agendamento",
+      "telefone_publico": "(62) 3201-4588",
+      "atualizado_em": "2026-12-02",
+      "dados_restritos": {
+        "responsavel_cpf": "666.777.888-99",
+        "contato_interno": "(62) 99999-0006",
+        "protocolo_interno": "INT-EXT-2026-31",
+        "observacao_administrativa": "Contrato logistico terceirizado sob numero 442/2026."
+      }
+    }
+  ]
+}
